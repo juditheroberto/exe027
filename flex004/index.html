@@ -5,22 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Flexible Box</title>
     <style>
-        body {
-            background-color: goldenrod;
-        }
+       
 
         div.conteiner {
             background-color: lightsalmon;
+            height: 300px;
             display: flex;
+            flex-flow: row nowrap;
+            justify-content: center;
+            align-items:center;
+            border-radius: 30px; 
+          
+            
             
             
         }
 
         div.item {
             background-color: lightskyblue;
-            border: 1px solid black;
+            border: 2px solid red;
             text-align: center;
-            flex:auto;
+            margin: 10px; 
+            
             
         }
 
@@ -41,6 +47,6 @@
 
     </div>
 
-    <h1>ESTUDANDO FLEX BOX</h1>
+   
 </body>
 </html>
